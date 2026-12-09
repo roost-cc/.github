@@ -1,7 +1,18 @@
 {
-  "version": 1,
+  "version": 2,
   "project": { "name": ".github" },
   "targets": { "local": {} },
   "platforms": ["linux/amd64"],
-  "vulns": {}
+  "promotion": "pre-push-gate",
+  "quarantine": "ci/quarantine.json",
+  "stages": {
+    "setup": { "skip": "no dependencies" },
+    "lint": { "skip": "no code" },
+    "typecheck": { "skip": "no code" },
+    "unit": { "skip": "no code" },
+    "integration": { "skip": "no code" },
+    "e2e": { "skip": "no code" },
+    "coverage": { "skip": "no code" },
+    "vulns": { "skip": "no lockfile" }
+  }
 }
