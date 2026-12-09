@@ -47,3 +47,6 @@ out/
 # bl runtime state: the workon lock and .bl/ (activity log, run state)
 .workon.lock
 .bl/
+
+# ci gate reports
+reports/
